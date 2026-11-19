@@ -526,9 +526,9 @@
   ]
  },
  "actor": {
-  "idle": "10_idle",
+  "idle": "lobby/10_idle",
   "boring": null,
-  "active": "20_active",
+  "active": "lobby/10_active",
   "faceBone": null,
   "mouthBone": null,
   "heightType": null,
@@ -536,9 +536,9 @@
   "pivot": null,
   "phases": [
    {
-    "idle": "10_idle",
+    "idle": "lobby/10_idle",
     "boring": null,
-    "active": "20_active"
+    "active": "lobby/10_active"
    }
   ],
   "volumeProfiles": []

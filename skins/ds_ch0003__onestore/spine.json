@@ -1,0 +1,953 @@
+{
+ "skin": "ds_ch0003",
+ "kind": "desire",
+ "character": "CH0003",
+ "store": "onestore",
+ "skel": "DS_CH0003.skel",
+ "atlas": "DS_CH0003.atlas",
+ "textures": [
+  "DS_CH0003.png"
+ ],
+ "animations": [
+  "10_basic/10_after_idle",
+  "10_basic/10_after_touch",
+  "10_basic/10_enter",
+  "10_basic/10_idle",
+  "10_basic/10_idle_1",
+  "10_basic/10_touch",
+  "10_basic/10_wait",
+  "10_reaction/10_A1_1",
+  "10_reaction/10_A1_3",
+  "10_reaction/10_A1_4",
+  "10_reaction/10_A2_1",
+  "10_reaction/10_A2_3",
+  "10_reaction/10_A2_4",
+  "10_reaction/10_H1",
+  "10_reaction/10_T1",
+  "30_overlay/30_B2",
+  "30_overlay/30_B2_idle",
+  "30_overlay/30_B2_idle_on",
+  "30_overlay/30_B2_off",
+  "30_overlay/30_B2_off_2",
+  "30_overlay/30_B2_on",
+  "30_overlay/30_B3",
+  "30_overlay/30_B3_idle",
+  "30_overlay/30_B3_idle_on",
+  "30_overlay/30_B3_off",
+  "30_overlay/30_B3_off_2",
+  "30_overlay/30_B3_on",
+  "30_overlay/30_H1",
+  "30_overlay/30_H1_whitout",
+  "30_overlay/30_T1",
+  "backup/0",
+  "backup/000",
+  "backup/0000"
+ ],
+ "animationGroups": {
+  "10_basic": [
+   "10_basic/10_after_idle",
+   "10_basic/10_after_touch",
+   "10_basic/10_enter",
+   "10_basic/10_idle",
+   "10_basic/10_idle_1",
+   "10_basic/10_touch",
+   "10_basic/10_wait"
+  ],
+  "10_reaction": [
+   "10_reaction/10_A1_1",
+   "10_reaction/10_A1_3",
+   "10_reaction/10_A1_4",
+   "10_reaction/10_A2_1",
+   "10_reaction/10_A2_3",
+   "10_reaction/10_A2_4",
+   "10_reaction/10_H1",
+   "10_reaction/10_T1"
+  ],
+  "30_overlay": [
+   "30_overlay/30_B2",
+   "30_overlay/30_B2_idle",
+   "30_overlay/30_B2_idle_on",
+   "30_overlay/30_B2_off",
+   "30_overlay/30_B2_off_2",
+   "30_overlay/30_B2_on",
+   "30_overlay/30_B3",
+   "30_overlay/30_B3_idle",
+   "30_overlay/30_B3_idle_on",
+   "30_overlay/30_B3_off",
+   "30_overlay/30_B3_off_2",
+   "30_overlay/30_B3_on",
+   "30_overlay/30_H1",
+   "30_overlay/30_H1_whitout",
+   "30_overlay/30_T1"
+  ],
+  "backup": [
+   "backup/0",
+   "backup/000",
+   "backup/0000"
+  ]
+ },
+ "faceAnimations": [],
+ "skins": [
+  "default"
+ ],
+ "spineVersion": "4.2.37",
+ "skeletonHash": "-5e283d1-1562c806",
+ "bounds": {
+  "x": -2114,
+  "y": -1501.6257,
+  "width": 4228,
+  "height": 3002.7168
+ },
+ "slots": 345,
+ "bones": 627,
+ "events": [
+  "voc_ch0003_desire_enjoy_1",
+  "voc_ch0003_desire_enjoy_2",
+  "voc_ch0003_desire_enjoy_3",
+  "voc_ch0003_desire_enjoy_4",
+  "voc_ch0003_desire_enjoy_5",
+  "voc_ch0003_desire_enjoy_6",
+  "voc_ch0003_desire_enjoy_7",
+  "voc_ch0003_desire_enjoy_8",
+  "voc_ch0003_desire_enjoy_9",
+  "voc_ch0003_desire_enjoy_10",
+  "voc_ch0003_desire_enjoy_11",
+  "voc_ch0003_desire_enjoy_12",
+  "voc_ch0003_desire_enjoy_13",
+  "voc_ch0003_desire_enjoy_14",
+  "voc_ch0003_desire_enjoy_15",
+  "voc_ch0003_desire_enjoy_16",
+  "voc_ch0003_desire_enjoy_17",
+  "voc_ch0003_desire_enjoy_18",
+  "voc_ch0003_desire_enjoy_19",
+  "voc_ch0003_desire_enjoy_20",
+  "voc_ch0003_desire_enjoy_21",
+  "voc_ch0003_desire_enjoy_22",
+  "voc_ch0003_desire_enjoy_23",
+  "voc_ch0003_desire_enjoy_24",
+  "voc_ch0003_desire_enjoy_25",
+  "voc_ch0003_desire_enjoy_26",
+  "voc_ch0003_desire_enjoy_27",
+  "voc_ch0003_desire_enjoy_28",
+  "voc_ch0003_desire_enjoy_29",
+  "voc_ch0003_desire_enjoy_30",
+  "voc_ch0003_desire_enjoy_31",
+  "voc_ch0003_desire_enjoy_32",
+  "voc_ch0003_desire_enjoy_33",
+  "voc_ch0003_desire_enjoy_34",
+  "voc_ch0003_desire_enjoy_35",
+  "voc_ch0003_desire_enjoy_36",
+  "voc_ch0003_desire_enjoy_37",
+  "voc_ch0003_desire_enjoy_38",
+  "voc_ch0003_desire_enjoy_39",
+  "voc_ch0003_desire_enjoy_40_1",
+  "voc_ch0003_desire_enjoy_40_1_ver2",
+  "voc_ch0003_desire_enjoy_40_2",
+  "voc_ch0003_desire_enjoy_40_3",
+  "voc_ch0003_desire_enjoy_40_4",
+  "voc_ch0003_desire_enjoy_40_4_ver2",
+  "voc_ch0003_desire_enjoy_41_1",
+  "voc_ch0003_desire_enjoy_41_2",
+  "voc_ch0003_desire_enjoy_41_3",
+  "voc_ch0003_desire_enjoy_41_4",
+  "voc_ch0003_desire_lobby_1",
+  "voc_ch0003_desire_lobby_2",
+  "voc_ch0003_desire_lobby_3",
+  "voc_ch0003_desire_lobby_4",
+  "voc_ch0003_desire_story_1",
+  "voc_ch0003_desire_story_2",
+  "voc_ch0003_desire_story_3",
+  "voc_ch0003_desire_story_4",
+  "voc_ch0003_desire_story_5",
+  "voc_ch0003_desire_story_6",
+  "voc_ch0003_desire_story_7",
+  "voc_ch0003_desire_story_8",
+  "voc_ch0003_desire_story_9",
+  "voc_ch0003_desire_story_10",
+  "voc_ch0003_desire_story_11",
+  "voc_ch0003_desire_story_12",
+  "voc_ch0003_desire_story_13",
+  "voc_ch0003_desire_story_14",
+  "voc_ch0003_desire_story_15",
+  "voc_ch0003_desire_story_16",
+  "voc_ch0003_desire_story_17",
+  "voc_ch0003_desire_story_18",
+  "voc_ch0003_desire_story_19"
+ ],
+ "attachments": [
+  "A1",
+  "A2",
+  "A3",
+  "B2",
+  "B3",
+  "ahoge_L_1",
+  "ahoge_L_2",
+  "ahoge_R_1",
+  "ahoge_R_2",
+  "arm_L_collarbone",
+  "arm_L_lower",
+  "arm_L_upper",
+  "arm_L_upper_part",
+  "arm_L_upper_sweat_1",
+  "arm_L_upper_sweat_2",
+  "arm_R_lower",
+  "arm_R_upper",
+  "bd_breast_L",
+  "bd_breast_R",
+  "bd_hip_L",
+  "bd_hip_R",
+  "bg_black",
+  "breast_L",
+  "breast_L_hand_1",
+  "breast_L_hand_10",
+  "breast_L_hand_2",
+  "breast_L_hand_3",
+  "breast_L_hand_4",
+  "breast_L_hand_5",
+  "breast_L_hand_6",
+  "breast_L_hand_7",
+  "breast_L_hand_8",
+  "breast_L_hand_9",
+  "breast_L_hand_shadow_1",
+  "breast_L_hand_shadow_2",
+  "breast_L_hand_shadow_3",
+  "breast_L_hand_shadow_4",
+  "breast_L_hand_shadow_A1_1",
+  "breast_L_hand_shadow_A1_2",
+  "breast_L_hand_skin_1",
+  "breast_L_hand_skin_2",
+  "breast_L_hand_skin_3",
+  "breast_L_hand_skin_4",
+  "breast_L_shadow_1",
+  "breast_L_shadow_2",
+  "breast_L_sweat",
+  "breast_R",
+  "breast_R_hand_1",
+  "breast_R_hand_2",
+  "breast_R_hand_3",
+  "breast_R_hand_4",
+  "breast_R_hand_5",
+  "breast_R_hand_shadow_1",
+  "breast_R_hand_shadow_2",
+  "breast_R_hand_shadow_A1_1",
+  "breast_R_hand_skin_1",
+  "breast_R_hand_skin_2",
+  "breast_R_shadow_1",
+  "breast_R_shadow_2",
+  "breast_R_shadow_3",
+  "breast_R_sweat_1",
+  "breast_R_sweat_2",
+  "breast_mark",
+  "breath",
+  "cage",
+  "cage_shadow",
+  "circle",
+  "eggplant",
+  "eggplant_erupted",
+  "eye_L",
+  "eye_R",
+  "eyebrow_default_L",
+  "eyebrow_default_R",
+  "eyebrow_enjoy1_L",
+  "eyebrow_enjoy1_R",
+  "eyebrow_enjoy2_L",
+  "eyebrow_enjoy2_R",
+  "eyebrow_finish_L",
+  "eyebrow_finish_R",
+  "eyebrow_orgasm1_L",
+  "eyebrow_orgasm1_R",
+  "eyebrow_orgasm2_L",
+  "eyebrow_orgasm2_R",
+  "eyebrow_phase2_L",
+  "eyebrow_phase_R",
+  "eyelid_closedeye1_L",
+  "eyelid_closedeye1_R",
+  "eyelid_closedeye1_flush2_L",
+  "eyelid_closedeye1_flush2_R",
+  "eyelid_default_L",
+  "eyelid_default_R",
+  "eyelid_enjoy,phase2_L",
+  "eyelid_enjoy,phase2_R",
+  "eyelid_orgasm1_L",
+  "eyelid_orgasm1_R",
+  "face",
+  "face_closedeye",
+  "face_shadow",
+  "face_sweat_1",
+  "face_sweat_2",
+  "face_sweat_3",
+  "face_sweat_4",
+  "face_sweat_5",
+  "face_tear_1",
+  "face_tear_1_oragasm2",
+  "face_tear_finish",
+  "feather",
+  "finger_L_1",
+  "finger_L_2",
+  "flully_1_ahoge",
+  "flully_1_beak",
+  "flully_1_body",
+  "flully_1_body_rope",
+  "flully_1_charm",
+  "flully_1_eye_L",
+  "flully_1_eye_R",
+  "flully_1_foot_L",
+  "flully_1_foot_R",
+  "flully_1_iris_L",
+  "flully_1_iris_R",
+  "flully_1_rope",
+  "flully_1_wing",
+  "flully_2_ahoge",
+  "flully_2_beak",
+  "flully_2_body",
+  "flully_2_body_rope",
+  "flully_2_charm",
+  "flully_2_eye_L",
+  "flully_2_eye_R",
+  "flully_2_foot_L",
+  "flully_2_foot_R",
+  "flully_2_iris_L",
+  "flully_2_iris_R",
+  "flully_2_rope",
+  "flully_2_wing",
+  "flully_3_ahoge",
+  "flully_3_beak",
+  "flully_3_body",
+  "flully_3_charm",
+  "flully_3_eye_L",
+  "flully_3_eye_R",
+  "flully_3_foot_L",
+  "flully_3_foot_R",
+  "flully_3_iris_L",
+  "flully_3_iris_R",
+  "flully_3_rope",
+  "flully_3_wing",
+  "flush_1_L",
+  "flush_1_R",
+  "flush_2",
+  "flush_2  closedeye",
+  "foot_L",
+  "hair_back_1",
+  "hair_back_3",
+  "hair_back_4",
+  "hair_front_1",
+  "hair_front_2",
+  "hair_front_3",
+  "hair_front_4",
+  "hair_front_5",
+  "hair_front_6",
+  "hair_front_sub",
+  "hair_side_L_1",
+  "hair_side_L_2",
+  "hair_side_L_3",
+  "hair_side_L_4",
+  "hair_side_R_1",
+  "hair_side_R_2",
+  "hair_side_R_3",
+  "hair_side_R_4",
+  "hair_side_R_5",
+  "hair_side_back_1",
+  "hair_side_back_2",
+  "hair_side_back_2_shadow",
+  "hair_side_back_3",
+  "hair_side_back_4",
+  "hair_side_back_5",
+  "hair_side_back_6",
+  "hair_side_down_L_1",
+  "hair_side_down_L_2",
+  "hair_side_down_L_3",
+  "hair_side_down_R_1",
+  "hair_side_down_R_2",
+  "hair_side_down_R_3",
+  "hair_side_down_R_4",
+  "hair_side_down_R_tie_1",
+  "hair_side_down_R_tie_2",
+  "hand_L",
+  "hand_L_2",
+  "hand_R",
+  "hand_sxxk_1",
+  "hand_sxxk_2",
+  "hand_sxxk_3",
+  "hand_tease_1",
+  "hand_tease_2",
+  "hip_C_wet_1",
+  "hip_C_wet_2",
+  "hip_C_wet_3",
+  "hip_L",
+  "hip_L_hand_1",
+  "hip_L_hand_2",
+  "hip_L_hand_3",
+  "hip_L_hand_4",
+  "hip_L_hand_5",
+  "hip_L_hand_6",
+  "hip_L_hand_7",
+  "hip_L_hand_shadow_1",
+  "hip_L_hand_shadow_2",
+  "hip_L_hand_shadow_3",
+  "hip_R",
+  "hip_R_hand_1",
+  "hip_R_hand_2",
+  "hip_R_hand_3",
+  "hip_R_hand_4",
+  "hip_R_hand_shadow_1",
+  "hip_R_hand_shadow_2",
+  "hip_R_hand_shadow_3",
+  "hip_R_hand_shadow_4",
+  "hip_mark",
+  "input_hand_1",
+  "input_hand_2",
+  "input_hand_3",
+  "input_hand_4",
+  "input_hand_5",
+  "input_hand_6",
+  "input_hand_7",
+  "lashes_closedeye1_L",
+  "lashes_closedeye1_R",
+  "lashes_closedeye2_L",
+  "lashes_closedeye2_R",
+  "lashes_default_L",
+  "lashes_default_R",
+  "lashes_enjoy_L",
+  "lashes_enjoy_R",
+  "lashes_orgasm1_L",
+  "lashes_orgasm1_R",
+  "lashes_phase2_L",
+  "lashes_phase2_R",
+  "lashes_under_defaut_L",
+  "lashes_under_defaut_R",
+  "lashes_under_phase2_L",
+  "lashes_under_phase_R",
+  "laundrybat",
+  "leg_L_lower",
+  "leg_L_upper",
+  "leg_L_upper_sweat_1",
+  "leg_L_upper_sweat_2",
+  "leg_L_upper_sweat_3",
+  "leg_R_lower",
+  "leg_R_upper",
+  "leg_R_upper_sweat_1",
+  "leg_R_upper_sweat_2",
+  "leg_R_upper_sweat_3",
+  "lily_back_1",
+  "lily_back_2",
+  "lily_back_3",
+  "lily_back_4",
+  "lily_front_1",
+  "lily_front_2",
+  "lily_front_3",
+  "lily_ribbon_1",
+  "lily_ribbon_2",
+  "lily_stamen",
+  "lily_tie_1",
+  "lily_tie_2",
+  "lily_tie_3",
+  "lily_tie_4",
+  "lily_tie_5",
+  "lily_tie_6",
+  "lily_tie_7",
+  "mouth_boring",
+  "mouth_default_1",
+  "mouth_default_2",
+  "mouth_default_3",
+  "mouth_default_4",
+  "mouth_enjoy2_1",
+  "mouth_enjoy2_2",
+  "mouth_enjoy2_3",
+  "mouth_enjoy2_4",
+  "mouth_orgasm1",
+  "mouth_orgasm2",
+  "mouth_phase2_1",
+  "mouth_phase2_2",
+  "mouth_phase2_3",
+  "mouth_phase2_4",
+  "mouth_phase2_5",
+  "mouth_smile",
+  "mouth_smile2",
+  "mouth_tease_1",
+  "mouth_tease_2",
+  "mouth_tease_3",
+  "mouth_tease_4",
+  "mouth_tease_5",
+  "neck",
+  "nipple_L_1",
+  "nipple_L_2_UNCEN",
+  "nipple_R_1",
+  "nipple_R_2_UNCEN",
+  "nose",
+  "nose_hanamizu",
+  "pelvis",
+  "pelvis_shadow",
+  "pixel",
+  "pupil_default_L",
+  "pupil_default_R",
+  "pupil_enjoy2_L",
+  "pupil_enjoy2_R",
+  "pupil_finish_L_1",
+  "pupil_finish_L_2",
+  "pupil_finish_L_3",
+  "pupil_finish_R_1",
+  "pupil_finish_R_2",
+  "pupil_finish_R_3",
+  "pupil_phase2_L_1",
+  "pupil_phase2_L_2",
+  "pupil_phase2_L_3",
+  "pupil_phase2_R_1",
+  "pupil_phase2_R_2",
+  "pupil_phase2_R_3",
+  "ring",
+  "rope_cage_1",
+  "rope_cage_2",
+  "rope_cage_3",
+  "rope_cage_4",
+  "rope_cage_5",
+  "rope_cage_back_1",
+  "rope_cage_back_3",
+  "rope_leg_L_1",
+  "rope_leg_L_2",
+  "rope_leg_L_3",
+  "rope_leg_L_4",
+  "rope_leg_L_5",
+  "rope_leg_L_6",
+  "rope_leg_L_back",
+  "rope_leg_R_1",
+  "rope_leg_R_2",
+  "rope_leg_R_back",
+  "rope_pelvis_1",
+  "rope_pelvis_2",
+  "rope_pelvis_3",
+  "rope_pelvis_back",
+  "rope_wrist_1",
+  "rope_wrist_2",
+  "rope_wrist_3",
+  "rope_wrist_4",
+  "rope_wrist_5",
+  "rope_wrist_6",
+  "rope_wrist_back",
+  "saliva_enjoy2",
+  "saliva_finish_1",
+  "saliva_finish_2",
+  "saliva_finish_3",
+  "saliva_orgasm1",
+  "saliva_orgasm2",
+  "saliva_phase2",
+  "saliva_tease",
+  "shoulder_L",
+  "shoulder_R",
+  "teeth_default",
+  "teeth_enjoy2",
+  "teeth_phase2",
+  "teeth_tease",
+  "tongue_phase2",
+  "tongue_tease"
+ ],
+ "censorship": {
+  "uncensored": [
+   "nipple_L_2_UNCEN",
+   "nipple_R_2_UNCEN"
+  ],
+  "censored": []
+ },
+ "actor": {
+  "idle": "10_basic/10_idle",
+  "boring": null,
+  "active": "10_basic/10_touch",
+  "faceBone": null,
+  "mouthBone": null,
+  "heightType": null,
+  "actorType": 1,
+  "pivot": null,
+  "phases": [
+   {
+    "idle": "10_basic/10_idle",
+    "boring": null,
+    "active": "10_basic/10_touch"
+   },
+   {
+    "idle": "10_basic/10_after_idle",
+    "boring": null,
+    "active": "10_basic/10_after_touch"
+   }
+  ],
+  "volumeProfiles": []
+ },
+ "sequences": [
+  {
+   "animation": "30_overlay/30_B2_on",
+   "cues": [
+    {
+     "time": 0.0,
+     "events": [
+      {
+       "type": "SpawnFxEvent",
+       "bone": "root",
+       "offset": {
+        "x": 0.0,
+        "y": 0.0
+       },
+       "prefab": {
+        "guid": "c373eaa6904d9b84e9fd2ae03a554887",
+        "subObject": null,
+        "subObjectType": null
+       },
+       "ignoreTimeScale": false,
+       "followRotate": false,
+       "followScale": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "animation": "30_overlay/30_B2_off",
+   "cues": [
+    {
+     "time": 0.032999999821186066,
+     "events": [
+      {
+       "type": "SpawnFxEvent",
+       "bone": "root",
+       "offset": {
+        "x": 0.0,
+        "y": 0.0
+       },
+       "prefab": {
+        "guid": "c373eaa6904d9b84e9fd2ae03a554887",
+        "subObject": null,
+        "subObjectType": null
+       },
+       "ignoreTimeScale": false,
+       "followRotate": false,
+       "followScale": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "animation": "30_overlay/30_B3_off",
+   "cues": [
+    {
+     "time": 0.08299999684095383,
+     "events": [
+      {
+       "type": "SpawnFxEvent",
+       "bone": "root",
+       "offset": {
+        "x": 0.0,
+        "y": 0.0
+       },
+       "prefab": {
+        "guid": "98f3d362b7dc0184da5a8fd9d9efb9fc",
+        "subObject": null,
+        "subObjectType": null
+       },
+       "ignoreTimeScale": false,
+       "followRotate": false,
+       "followScale": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "animation": "30_overlay/30_B3_on",
+   "cues": [
+    {
+     "time": 0.0,
+     "events": [
+      {
+       "type": "SpawnFxEvent",
+       "bone": "root",
+       "offset": {
+        "x": 0.0,
+        "y": 0.0
+       },
+       "prefab": {
+        "guid": "98f3d362b7dc0184da5a8fd9d9efb9fc",
+        "subObject": null,
+        "subObjectType": null
+       },
+       "ignoreTimeScale": false,
+       "followRotate": false,
+       "followScale": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "animation": "30_overlay/30_T1",
+   "cues": [
+    {
+     "time": 2.5999999046325684,
+     "events": [
+      {
+       "type": "SpawnFxEvent",
+       "bone": "root",
+       "offset": {
+        "x": 0.0,
+        "y": 0.0
+       },
+       "prefab": {
+        "guid": "15790c16724703846b2a2a1982d9d2b9",
+        "subObject": null,
+        "subObjectType": null
+       },
+       "ignoreTimeScale": false,
+       "followRotate": false,
+       "followScale": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "animation": "30_overlay/30_B2_idle_on",
+   "cues": [
+    {
+     "time": 0.0,
+     "events": [
+      {
+       "type": "SpawnFxEvent",
+       "bone": "root",
+       "offset": {
+        "x": 0.0,
+        "y": 0.0
+       },
+       "prefab": {
+        "guid": "38f21db42b605f14992c6a826294ab86",
+        "subObject": null,
+        "subObjectType": null
+       },
+       "ignoreTimeScale": false,
+       "followRotate": false,
+       "followScale": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "animation": "30_overlay/30_B3_idle_on",
+   "cues": [
+    {
+     "time": 0.0,
+     "events": [
+      {
+       "type": "SpawnFxEvent",
+       "bone": "root",
+       "offset": {
+        "x": 0.0,
+        "y": 0.0
+       },
+       "prefab": {
+        "guid": "6b8cb87838db278409a153dc6b4a8895",
+        "subObject": null,
+        "subObjectType": null
+       },
+       "ignoreTimeScale": false,
+       "followRotate": false,
+       "followScale": false
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "touch": {
+  "boxes": [
+   "A1",
+   "A2",
+   "A3",
+   "B2",
+   "B3",
+   "bd_breast_L",
+   "bd_breast_R",
+   "bd_hip_L",
+   "bd_hip_R"
+  ],
+  "jigglers": [],
+  "regions": [
+   {
+    "box": "A1",
+    "code": "A1",
+    "side": null,
+    "state": null,
+    "effect": "generic"
+   },
+   {
+    "box": "A2",
+    "code": "A2",
+    "side": null,
+    "state": null,
+    "effect": "generic"
+   },
+   {
+    "box": "A3",
+    "code": "A3",
+    "side": null,
+    "state": null,
+    "effect": "generic"
+   },
+   {
+    "box": "B2",
+    "code": "B2",
+    "side": null,
+    "state": null,
+    "effect": "generic"
+   },
+   {
+    "box": "B3",
+    "code": "B3",
+    "side": null,
+    "state": null,
+    "effect": "generic"
+   },
+   {
+    "box": "bd_breast_L",
+    "code": "breast",
+    "side": "L",
+    "state": null,
+    "effect": "generic"
+   },
+   {
+    "box": "bd_breast_R",
+    "code": "breast",
+    "side": "R",
+    "state": null,
+    "effect": "generic"
+   },
+   {
+    "box": "bd_hip_L",
+    "code": "hip",
+    "side": "L",
+    "state": null,
+    "effect": "generic"
+   },
+   {
+    "box": "bd_hip_R",
+    "code": "hip",
+    "side": "R",
+    "state": null,
+    "effect": "generic"
+   }
+  ],
+  "orphanReactions": []
+ },
+ "world": {
+  "skeleton": {
+   "x": 0.0,
+   "y": 0.0,
+   "scale": 1.0,
+   "dataScale": 0.009999999776482582
+  },
+  "ppu": 100.0,
+  "cutsceneOffsets": [
+   {
+    "category": {
+     "fileId": 2,
+     "pathId": -1448471105419328718
+    },
+    "samples": [
+     {
+      "aspect": 1.0,
+      "position": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "rotation": 0.0,
+      "scale": 0.6499999761581421
+     },
+     {
+      "aspect": 1.3333333730697632,
+      "position": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "rotation": 0.0,
+      "scale": 0.8999999761581421
+     },
+     {
+      "aspect": 1.600547194480896,
+      "position": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "rotation": 0.0,
+      "scale": 1.0499999523162842
+     },
+     {
+      "aspect": 1.7781155109405518,
+      "position": {
+       "x": 0.0,
+       "y": 0.0
+      },
+      "rotation": 0.0,
+      "scale": 1.0499999523162842
+     },
+     {
+      "aspect": 2.1666667461395264,
+      "position": {
+       "x": 0.0,
+       "y": -50.0
+      },
+      "rotation": 0.0,
+      "scale": 1.0499999523162842
+     },
+     {
+      "aspect": 2.777777671813965,
+      "position": {
+       "x": 0.0,
+       "y": -150.0
+      },
+      "rotation": 10.0,
+      "scale": 1.0499999523162842
+     }
+    ]
+   }
+  ],
+  "camera": {
+   "verticalFov": 60.0,
+   "nearClip": 0.009999999776482582,
+   "farClip": 100000.0
+  },
+  "postProcessors": [
+   {
+    "type": "RenderTextureCutsceneSilhouettePostProcessor",
+    "enabled": true,
+    "tint": {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0
+    },
+    "overlay": {
+     "texture": "postprocess_overlay_Silhouette.png",
+     "source": "Silhouette"
+    },
+    "background": {
+     "texture": "postprocess_background_white.png",
+     "source": "white"
+    }
+   }
+  ],
+  "bg": {
+   "name": "DS_CH0003_bg",
+   "tex": "DS_CH0003_bg.png",
+   "x": 0.0,
+   "y": 0.0,
+   "w": 42.28696,
+   "h": 26.45
+  },
+  "backgrounds": [
+   {
+    "name": "DS_CH0003_bg",
+    "tex": "DS_CH0003_bg.png",
+    "x": 0.0,
+    "y": 0.0,
+    "w": 42.28696,
+    "h": 26.45
+   }
+  ]
+ }
+}

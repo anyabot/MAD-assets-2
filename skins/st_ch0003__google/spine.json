@@ -2,7 +2,7 @@
  "skin": "st_ch0003",
  "kind": "standing",
  "character": "CH0003",
- "store": "onestore",
+ "store": "google",
  "skel": "ST_CH0003.skel",
  "atlas": "ST_CH0003.atlas",
  "textures": [
@@ -23,7 +23,7 @@
   "01_serious",
   "01_shy",
   "01_smile",
-  "01_suprised",
+  "01_surprised",
   "01_unique01",
   "01_unique02"
  ],
@@ -45,7 +45,7 @@
    "01_serious",
    "01_shy",
    "01_smile",
-   "01_suprised",
+   "01_surprised",
    "01_unique01",
    "01_unique02"
   ]
@@ -61,7 +61,7 @@
   "01_serious",
   "01_shy",
   "01_smile",
-  "01_suprised",
+  "01_surprised",
   "01_unique01",
   "01_unique02"
  ],
@@ -69,15 +69,15 @@
   "default"
  ],
  "spineVersion": "4.2.37",
- "skeletonHash": "eedf34e-38ecc0e5",
+ "skeletonHash": "-7dd0911d-6b4020bf",
  "bounds": {
   "x": -2605.0022,
   "y": -44.0001,
   "width": 5037.0039,
   "height": 7085
  },
- "slots": 176,
- "bones": 436,
+ "slots": 179,
+ "bones": 449,
  "events": [],
  "attachments": [
   "ahoge_L_back",
