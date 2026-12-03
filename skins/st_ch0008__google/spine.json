@@ -9,8 +9,12 @@
   "ST_CH0008.png"
  ],
  "animations": [
+  "00_active",
+  "00_breast_touch",
+  "00_idle_boring",
   "00_idle_normal",
   "01_anger",
+  "01_closeeye",
   "01_embarrassed",
   "01_fear",
   "01_happy",
@@ -23,10 +27,14 @@
  ],
  "animationGroups": {
   "00": [
+   "00_active",
+   "00_breast_touch",
+   "00_idle_boring",
    "00_idle_normal"
   ],
   "01": [
    "01_anger",
+   "01_closeeye",
    "01_embarrassed",
    "01_fear",
    "01_happy",
@@ -40,6 +48,7 @@
  },
  "faceAnimations": [
   "01_anger",
+  "01_closeeye",
   "01_embarrassed",
   "01_fear",
   "01_happy",
@@ -54,15 +63,15 @@
   "default"
  ],
  "spineVersion": "4.2.37",
- "skeletonHash": "767bfedf266beedb",
+ "skeletonHash": "-465a2e44-977de8c",
  "bounds": {
   "x": -1534.6287,
   "y": -277.7999,
   "width": 3059.9685,
   "height": 4475.9961
  },
- "slots": 125,
- "bones": 219,
+ "slots": 135,
+ "bones": 225,
  "events": [],
  "attachments": [
   "arm_L_hand_finger_1",
@@ -88,6 +97,17 @@
   "arm_up_R_hand_front",
   "arm_up_R_lower",
   "arm_up_R_upper",
+  "bd_arm_L_lower",
+  "bd_arm_L_upper",
+  "bd_arm_R_lower",
+  "bd_arm_R_upper",
+  "bd_body",
+  "bd_chest",
+  "bd_face",
+  "bd_leg_L",
+  "bd_leg_R",
+  "bd_object",
+  "bd_oppai_R",
   "blush_1",
   "blush_2",
   "booster",
@@ -130,6 +150,7 @@
   "eye_hitomi_bright_upper",
   "eye_pupil_embarrassed",
   "eye_pupil_normal",
+  "eye_pupil_question",
   "eye_sad",
   "eye_unique1",
   "eye_unique2",
@@ -139,7 +160,6 @@
   "eyebrow_normal",
   "eyelid",
   "eyelid_anger",
-  "garterbelt_R_guide",
   "hair_front_1_addon",
   "hair_front_2",
   "hair_front_2_addon",
@@ -196,10 +216,13 @@
   "mouth_unique3",
   "neck",
   "nose",
-  "oppai_L_light1",
+  "nouse_eye_pupil_fire",
+  "nouse_eye_pupil_impact",
+  "oppai_L_CENSORED",
   "oppai_L_light2",
-  "oppai_R_light1",
+  "oppai_R_CENSORED",
   "oppai_R_light2",
+  "pelvis_CENSORED",
   "pelvis_corset_L",
   "pelvis_corset_L_garterbelt",
   "pelvis_corset_L_garterbelt_band",
@@ -234,9 +257,99 @@
  },
  "sequences": [],
  "touch": {
-  "boxes": [],
+  "boxes": [
+   "bd_arm_L_lower",
+   "bd_arm_L_upper",
+   "bd_arm_R_lower",
+   "bd_arm_R_upper",
+   "bd_body",
+   "bd_chest",
+   "bd_face",
+   "bd_leg_L",
+   "bd_leg_R",
+   "bd_object",
+   "bd_oppai_R"
+  ],
   "jigglers": [],
-  "regions": [],
+  "regions": [
+   {
+    "box": "bd_arm_L_lower",
+    "code": "arm_L_lower",
+    "side": null,
+    "state": null,
+    "effect": "generic"
+   },
+   {
+    "box": "bd_arm_L_upper",
+    "code": "arm_L_upper",
+    "side": null,
+    "state": null,
+    "effect": "generic"
+   },
+   {
+    "box": "bd_arm_R_lower",
+    "code": "arm_R_lower",
+    "side": null,
+    "state": null,
+    "effect": "generic"
+   },
+   {
+    "box": "bd_arm_R_upper",
+    "code": "arm_R_upper",
+    "side": null,
+    "state": null,
+    "effect": "generic"
+   },
+   {
+    "box": "bd_body",
+    "code": "body",
+    "side": null,
+    "state": null,
+    "effect": "generic"
+   },
+   {
+    "box": "bd_chest",
+    "code": "chest",
+    "side": null,
+    "state": null,
+    "effect": "generic"
+   },
+   {
+    "box": "bd_face",
+    "code": "face",
+    "side": null,
+    "state": null,
+    "effect": "generic"
+   },
+   {
+    "box": "bd_leg_L",
+    "code": "leg",
+    "side": "L",
+    "state": null,
+    "effect": "generic"
+   },
+   {
+    "box": "bd_leg_R",
+    "code": "leg",
+    "side": "R",
+    "state": null,
+    "effect": "generic"
+   },
+   {
+    "box": "bd_object",
+    "code": "object",
+    "side": null,
+    "state": null,
+    "effect": "generic"
+   },
+   {
+    "box": "bd_oppai_R",
+    "code": "oppai",
+    "side": "R",
+    "state": null,
+    "effect": "generic"
+   }
+  ],
   "orphanReactions": []
  },
  "world": {

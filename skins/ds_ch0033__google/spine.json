@@ -568,7 +568,40 @@
    "bd_hip_L",
    "bd_hip_R"
   ],
-  "jigglers": [],
+  "jigglers": [
+   {
+    "box": "bd_A2",
+    "bone": "gyro_breast",
+    "strength": 1.0,
+    "maxDistance": 8.0,
+    "springStrength": 200.0,
+    "springDamping": 0.20000000298023224
+   },
+   {
+    "box": "bd_hip_L",
+    "bone": "gyro_hip_L",
+    "strength": 0.5,
+    "maxDistance": 5.0,
+    "springStrength": 150.0,
+    "springDamping": 0.4000000059604645
+   },
+   {
+    "box": "bd_hip_R",
+    "bone": "gyro_hip_R",
+    "strength": 0.5,
+    "maxDistance": 5.0,
+    "springStrength": 150.0,
+    "springDamping": 0.4000000059604645
+   },
+   {
+    "box": "bd_BG",
+    "bone": "gyro_BG",
+    "strength": 0.0,
+    "maxDistance": 20.0,
+    "springStrength": 150.0,
+    "springDamping": 0.5
+   }
+  ],
   "regions": [
    {
     "box": "bd_A1",
@@ -582,7 +615,8 @@
     "code": "A2",
     "side": null,
     "state": null,
-    "effect": "generic"
+    "bone": "gyro_breast",
+    "effect": "physics"
    },
    {
     "box": "bd_A3",
@@ -610,7 +644,8 @@
     "code": "BG",
     "side": null,
     "state": null,
-    "effect": "generic"
+    "bone": "gyro_BG",
+    "effect": "physics"
    },
    {
     "box": "bd_T1",
@@ -624,14 +659,16 @@
     "code": "hip",
     "side": "L",
     "state": null,
-    "effect": "generic"
+    "bone": "gyro_hip_L",
+    "effect": "physics"
    },
    {
     "box": "bd_hip_R",
     "code": "hip",
     "side": "R",
     "state": null,
-    "effect": "generic"
+    "bone": "gyro_hip_R",
+    "effect": "physics"
    }
   ],
   "orphanReactions": []

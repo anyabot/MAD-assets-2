@@ -92,17 +92,19 @@
  },
  "faceAnimations": [],
  "skins": [
-  "default"
+  "default",
+  "jp",
+  "standard"
  ],
  "spineVersion": "4.2.37",
- "skeletonHash": "36075eca517b14b1",
+ "skeletonHash": "a52b532513f2dd7",
  "bounds": {
   "x": -2750.1995,
   "y": -1878.3303,
   "width": 5500.3989,
   "height": 3756.6606
  },
- "slots": 184,
+ "slots": 185,
  "bones": 288,
  "events": [
   "voc_ch0058_desire_enjoy_1",
@@ -271,9 +273,12 @@
   "nipple_R_UNCEN_3",
   "nipple_R_UNCEN_4",
   "nipple_R_UNCEN_5",
-  "panty_2_UNCEN",
   "panty_UNCEN",
+  "panty_UNCEN2",
+  "panty_UNCEN3",
+  "panty_UNCEN_jp",
   "panty_UNCEN_shadow",
+  "panty_UNCEN_shadow2",
   "pus",
   "pus_2",
   "ribbon_L_1",
@@ -308,7 +313,6 @@
   "uncensored": [
    "leg_upper_L_UNCEN",
    "leg_upper_R_UNCEN",
-   "panty_2_UNCEN",
    "panty_UNCEN",
    "water_1_UNCEN",
    "water_2_UNCEN",
@@ -351,7 +355,32 @@
    "bd_face",
    "bd_pelvis"
   ],
-  "jigglers": [],
+  "jigglers": [
+   {
+    "box": "bd_breast_L",
+    "bone": "gyro_breast_L",
+    "strength": 1.0,
+    "maxDistance": 15.0,
+    "springStrength": 150.0,
+    "springDamping": 0.20000000298023224
+   },
+   {
+    "box": "bd_breast_R",
+    "bone": "gyro_breast_R",
+    "strength": 1.0,
+    "maxDistance": 15.0,
+    "springStrength": 150.0,
+    "springDamping": 0.20000000298023224
+   },
+   {
+    "box": "bd_pelvis",
+    "bone": "gyro_vagina",
+    "strength": 1.0,
+    "maxDistance": 8.0,
+    "springStrength": 200.0,
+    "springDamping": 0.4000000059604645
+   }
+  ],
   "regions": [
    {
     "box": "bd_breast",
@@ -365,14 +394,16 @@
     "code": "breast",
     "side": "L",
     "state": null,
-    "effect": "generic"
+    "bone": "gyro_breast_L",
+    "effect": "physics"
    },
    {
     "box": "bd_breast_R",
     "code": "breast",
     "side": "R",
     "state": null,
-    "effect": "generic"
+    "bone": "gyro_breast_R",
+    "effect": "physics"
    },
    {
     "box": "bd_face",
@@ -386,7 +417,8 @@
     "code": "pelvis",
     "side": null,
     "state": null,
-    "effect": "generic"
+    "bone": "gyro_vagina",
+    "effect": "physics"
    }
   ],
   "orphanReactions": []
@@ -402,7 +434,7 @@
   "cutsceneOffsets": [
    {
     "category": {
-     "fileId": 3,
+     "fileId": 2,
      "pathId": -1448471105419328718
     },
     "samples": [

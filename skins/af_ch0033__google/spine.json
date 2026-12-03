@@ -492,70 +492,152 @@
    "bd_leg_R",
    "bd_leg_upper_L"
   ],
-  "jigglers": [],
+  "jigglers": [
+   {
+    "box": "bd_belly",
+    "bone": "gyro_belly",
+    "strength": 1.0,
+    "maxDistance": 8.0,
+    "springStrength": 150.0,
+    "springDamping": 0.4000000059604645
+   },
+   {
+    "box": "bd_breast_L",
+    "bone": "gyro_breast_L",
+    "strength": 1.0,
+    "maxDistance": 6.0,
+    "springStrength": 150.0,
+    "springDamping": 0.20000000298023224
+   },
+   {
+    "box": "bd_breast_R",
+    "bone": "gyro_breast_R",
+    "strength": 1.0,
+    "maxDistance": 6.0,
+    "springStrength": 150.0,
+    "springDamping": 0.20000000298023224
+   },
+   {
+    "box": "bd_foot_L",
+    "bone": "gyro_foot_L",
+    "strength": 0.5,
+    "maxDistance": 7.0,
+    "springStrength": 150.0,
+    "springDamping": 0.4000000059604645
+   },
+   {
+    "box": "bd_leg_upper_L",
+    "bone": "gyro_leg_upper_L",
+    "strength": 0.800000011920929,
+    "maxDistance": 10.0,
+    "springStrength": 200.0,
+    "springDamping": 0.20000000298023224
+   },
+   {
+    "box": "bd_hip_L",
+    "bone": "gyro_hip_L",
+    "strength": 0.800000011920929,
+    "maxDistance": 6.0,
+    "springStrength": 200.0,
+    "springDamping": 0.20000000298023224
+   },
+   {
+    "box": "bd_leg_R",
+    "bone": "gyro_knee_R",
+    "strength": 0.5,
+    "maxDistance": 6.0,
+    "springStrength": 150.0,
+    "springDamping": 0.5
+   },
+   {
+    "box": "bd_BG",
+    "bone": "gyro_control_BG",
+    "strength": 0.0,
+    "maxDistance": 20.0,
+    "springStrength": 150.0,
+    "springDamping": 0.4000000059604645
+   },
+   {
+    "box": "bd_leg_L",
+    "bone": "gyro_knee_L",
+    "strength": 0.30000001192092896,
+    "maxDistance": 6.0,
+    "springStrength": 150.0,
+    "springDamping": 0.4000000059604645
+   }
+  ],
   "regions": [
    {
     "box": "bd_BG",
     "code": "BG",
     "side": null,
     "state": null,
-    "effect": "generic"
+    "bone": "gyro_control_BG",
+    "effect": "physics"
    },
    {
     "box": "bd_belly",
     "code": "belly",
     "side": null,
     "state": null,
-    "effect": "generic"
+    "bone": "gyro_belly",
+    "effect": "physics"
    },
    {
     "box": "bd_breast_L",
     "code": "breast",
     "side": "L",
     "state": null,
-    "effect": "generic"
+    "bone": "gyro_breast_L",
+    "effect": "physics"
    },
    {
     "box": "bd_breast_R",
     "code": "breast",
     "side": "R",
     "state": null,
-    "effect": "generic"
+    "bone": "gyro_breast_R",
+    "effect": "physics"
    },
    {
     "box": "bd_foot_L",
     "code": "foot",
     "side": "L",
     "state": null,
-    "effect": "generic"
+    "bone": "gyro_foot_L",
+    "effect": "physics"
    },
    {
     "box": "bd_hip_L",
     "code": "hip",
     "side": "L",
     "state": null,
-    "effect": "generic"
+    "bone": "gyro_hip_L",
+    "effect": "physics"
    },
    {
     "box": "bd_leg_L",
     "code": "leg",
     "side": "L",
     "state": null,
-    "effect": "generic"
+    "bone": "gyro_knee_L",
+    "effect": "physics"
    },
    {
     "box": "bd_leg_R",
     "code": "leg",
     "side": "R",
     "state": null,
-    "effect": "generic"
+    "bone": "gyro_knee_R",
+    "effect": "physics"
    },
    {
     "box": "bd_leg_upper_L",
     "code": "leg_upper",
     "side": "L",
     "state": null,
-    "effect": "generic"
+    "bone": "gyro_leg_upper_L",
+    "effect": "physics"
    }
   ],
   "orphanReactions": []

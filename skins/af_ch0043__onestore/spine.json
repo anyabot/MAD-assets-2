@@ -442,7 +442,40 @@
    "bd_pelvis",
    "bd_towel"
   ],
-  "jigglers": [],
+  "jigglers": [
+   {
+    "box": "bd_breast_L",
+    "bone": "gyro_breast_L",
+    "strength": 1.0,
+    "maxDistance": 10.0,
+    "springStrength": 200.0,
+    "springDamping": 0.20000000298023224
+   },
+   {
+    "box": "bd_breast_R",
+    "bone": "gyro_breast_R",
+    "strength": 1.0,
+    "maxDistance": 10.0,
+    "springStrength": 200.0,
+    "springDamping": 0.20000000298023224
+   },
+   {
+    "box": "bd_towel",
+    "bone": "gyro_towel",
+    "strength": 1.0,
+    "maxDistance": 10.0,
+    "springStrength": 200.0,
+    "springDamping": 0.20000000298023224
+   },
+   {
+    "box": "bd_pelvis",
+    "bone": "gyro_pelvis",
+    "strength": 0.0,
+    "maxDistance": 6.0,
+    "springStrength": 200.0,
+    "springDamping": 0.5
+   }
+  ],
   "regions": [
    {
     "box": "bd_arm_R",
@@ -470,14 +503,16 @@
     "code": "breast",
     "side": "L",
     "state": null,
-    "effect": "generic"
+    "bone": "gyro_breast_L",
+    "effect": "physics"
    },
    {
     "box": "bd_breast_R",
     "code": "breast",
     "side": "R",
     "state": null,
-    "effect": "generic"
+    "bone": "gyro_breast_R",
+    "effect": "physics"
    },
    {
     "box": "bd_face",
@@ -505,14 +540,16 @@
     "code": "pelvis",
     "side": null,
     "state": null,
-    "effect": "generic"
+    "bone": "gyro_pelvis",
+    "effect": "physics"
    },
    {
     "box": "bd_towel",
     "code": "towel",
     "side": null,
     "state": null,
-    "effect": "generic"
+    "bone": "gyro_towel",
+    "effect": "physics"
    }
   ],
   "orphanReactions": []

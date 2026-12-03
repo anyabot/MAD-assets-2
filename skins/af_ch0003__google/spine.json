@@ -39,9 +39,6 @@
   "mouth/mouth_E",
   "mouth/mouth_F",
   "mouth/mouth_G",
-  "setup/00",
-  "setup/000",
-  "setup/0000",
   "setup/bdset_1"
  ],
  "animationGroups": {
@@ -82,9 +79,6 @@
    "mouth/mouth_G"
   ],
   "setup": [
-   "setup/00",
-   "setup/000",
-   "setup/0000",
    "setup/bdset_1"
   ]
  },
@@ -101,12 +95,12 @@
   "default"
  ],
  "spineVersion": "4.2.37",
- "skeletonHash": "-3c3e16c1795ab195",
+ "skeletonHash": "49595c615eadc436",
  "bounds": {
-  "x": -1795.4702,
-  "y": -1006.4161,
-  "width": 3590.9595,
-  "height": 2012.9116
+  "x": -2396.5,
+  "y": -1506.6251,
+  "width": 4802,
+  "height": 3002.5002
  },
  "slots": 215,
  "bones": 354,
@@ -504,28 +498,56 @@
    "bd_breast_R",
    "bd_vagina"
   ],
-  "jigglers": [],
+  "jigglers": [
+   {
+    "box": "bd_breast_L",
+    "bone": "gyro_breast_L",
+    "strength": 1.0,
+    "maxDistance": 10.0,
+    "springStrength": 150.0,
+    "springDamping": 0.20000000298023224
+   },
+   {
+    "box": "bd_breast_R",
+    "bone": "gyro_breast_R",
+    "strength": 1.0,
+    "maxDistance": 10.0,
+    "springStrength": 150.0,
+    "springDamping": 0.20000000298023224
+   },
+   {
+    "box": "bd_vagina",
+    "bone": "gyro_vagina",
+    "strength": 0.800000011920929,
+    "maxDistance": 4.0,
+    "springStrength": 200.0,
+    "springDamping": 0.4000000059604645
+   }
+  ],
   "regions": [
    {
     "box": "bd_breast_L",
     "code": "breast",
     "side": "L",
     "state": null,
-    "effect": "generic"
+    "bone": "gyro_breast_L",
+    "effect": "physics"
    },
    {
     "box": "bd_breast_R",
     "code": "breast",
     "side": "R",
     "state": null,
-    "effect": "generic"
+    "bone": "gyro_breast_R",
+    "effect": "physics"
    },
    {
     "box": "bd_vagina",
     "code": "vagina",
     "side": null,
     "state": null,
-    "effect": "generic"
+    "bone": "gyro_vagina",
+    "effect": "physics"
    }
   ],
   "orphanReactions": []

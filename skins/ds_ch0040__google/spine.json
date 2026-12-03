@@ -744,7 +744,32 @@
    "bd_breast_L",
    "bd_breast_R"
   ],
-  "jigglers": [],
+  "jigglers": [
+   {
+    "box": "bd_breast_L",
+    "bone": "gyro_breast_L",
+    "strength": 0.800000011920929,
+    "maxDistance": 15.0,
+    "springStrength": 150.0,
+    "springDamping": 0.20000000298023224
+   },
+   {
+    "box": "bd_breast_R",
+    "bone": "gyro_breast_R",
+    "strength": 0.800000011920929,
+    "maxDistance": 15.0,
+    "springStrength": 150.0,
+    "springDamping": 0.20000000298023224
+   },
+   {
+    "box": "bd_H1",
+    "bone": "gyro_vagina",
+    "strength": 0.699999988079071,
+    "maxDistance": 6.0,
+    "springStrength": 200.0,
+    "springDamping": 0.3499999940395355
+   }
+  ],
   "regions": [
    {
     "box": "bd_A1",
@@ -779,21 +804,24 @@
     "code": "H1",
     "side": null,
     "state": null,
-    "effect": "generic"
+    "bone": "gyro_vagina",
+    "effect": "physics"
    },
    {
     "box": "bd_breast_L",
     "code": "breast",
     "side": "L",
     "state": null,
-    "effect": "generic"
+    "bone": "gyro_breast_L",
+    "effect": "physics"
    },
    {
     "box": "bd_breast_R",
     "code": "breast",
     "side": "R",
     "state": null,
-    "effect": "generic"
+    "bone": "gyro_breast_R",
+    "effect": "physics"
    }
   ],
   "orphanReactions": []

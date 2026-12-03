@@ -9,6 +9,9 @@
   "ST_CH0044.png"
  ],
  "animations": [
+  "00_active",
+  "00_breast_touch",
+  "00_idle_boring",
   "00_idle_normal",
   "01_angry",
   "01_closeeye",
@@ -36,6 +39,9 @@
    "style_3"
   ],
   "00": [
+   "00_active",
+   "00_breast_touch",
+   "00_idle_boring",
    "00_idle_normal"
   ],
   "01": [
@@ -77,15 +83,15 @@
   "default"
  ],
  "spineVersion": "4.2.37",
- "skeletonHash": "51d55cc267e19dd5",
+ "skeletonHash": "63b2fa3938213a00",
  "bounds": {
-  "x": -5259.0034,
+  "x": -5259.0024,
   "y": -634.0001,
-  "width": 7865.0029,
+  "width": 7865.002,
   "height": 9944.9219
  },
- "slots": 254,
- "bones": 262,
+ "slots": 268,
+ "bones": 267,
  "events": [],
  "attachments": [
   "FX_surprised",
@@ -99,6 +105,15 @@
   "arm_L_upper_shirt",
   "arm_R_lower",
   "arm_R_upper",
+  "bd_arm_L",
+  "bd_arm_R",
+  "bd_body",
+  "bd_face",
+  "bd_leg_L",
+  "bd_leg_R",
+  "bd_object",
+  "bd_oppai_L",
+  "bd_oppai_R",
   "blade_L_1",
   "blade_L_2",
   "blade_L_FX_blade",
@@ -293,8 +308,27 @@
   "mecha_wing_L_main_FX_flare",
   "mecha_wing_L_main_Thruster",
   "mecha_wing_L_main_Thruster_FX_1",
+  "mecha_wing_L_main_Thruster_FX_10",
+  "mecha_wing_L_main_Thruster_FX_11",
+  "mecha_wing_L_main_Thruster_FX_12",
+  "mecha_wing_L_main_Thruster_FX_13",
+  "mecha_wing_L_main_Thruster_FX_14",
+  "mecha_wing_L_main_Thruster_FX_15",
+  "mecha_wing_L_main_Thruster_FX_16",
+  "mecha_wing_L_main_Thruster_FX_17",
+  "mecha_wing_L_main_Thruster_FX_18",
+  "mecha_wing_L_main_Thruster_FX_19",
   "mecha_wing_L_main_Thruster_FX_2",
+  "mecha_wing_L_main_Thruster_FX_20",
+  "mecha_wing_L_main_Thruster_FX_21",
+  "mecha_wing_L_main_Thruster_FX_22",
   "mecha_wing_L_main_Thruster_FX_3",
+  "mecha_wing_L_main_Thruster_FX_4",
+  "mecha_wing_L_main_Thruster_FX_5",
+  "mecha_wing_L_main_Thruster_FX_6",
+  "mecha_wing_L_main_Thruster_FX_7",
+  "mecha_wing_L_main_Thruster_FX_8",
+  "mecha_wing_L_main_Thruster_FX_9",
   "mecha_wing_L_main_back",
   "mecha_wing_L_main_front",
   "mecha_wing_L_main_lower",
@@ -338,6 +372,8 @@
   "neck_collar_R_back",
   "nose",
   "nose_shadow",
+  "oppai_L_CEN",
+  "oppai_R_CEN",
   "oppai_R_shadow",
   "shield_FX_1",
   "shield_FX_2",
@@ -367,7 +403,6 @@
   "sweat_shy",
   "sweat_surprised_1",
   "sweat_surprised_2",
-  "tear",
   "tear_sad_1",
   "tear_sad_2",
   "tear_sad_3",
@@ -382,7 +417,10 @@
  ],
  "censorship": {
   "uncensored": [],
-  "censored": []
+  "censored": [
+   "oppai_L_CEN",
+   "oppai_R_CEN"
+  ]
  },
  "actor": {
   "idle": "00_idle_normal",
@@ -407,9 +445,83 @@
  },
  "sequences": [],
  "touch": {
-  "boxes": [],
+  "boxes": [
+   "bd_arm_L",
+   "bd_arm_R",
+   "bd_body",
+   "bd_face",
+   "bd_leg_L",
+   "bd_leg_R",
+   "bd_object",
+   "bd_oppai_L",
+   "bd_oppai_R"
+  ],
   "jigglers": [],
-  "regions": [],
+  "regions": [
+   {
+    "box": "bd_arm_L",
+    "code": "arm",
+    "side": "L",
+    "state": null,
+    "effect": "generic"
+   },
+   {
+    "box": "bd_arm_R",
+    "code": "arm",
+    "side": "R",
+    "state": null,
+    "effect": "generic"
+   },
+   {
+    "box": "bd_body",
+    "code": "body",
+    "side": null,
+    "state": null,
+    "effect": "generic"
+   },
+   {
+    "box": "bd_face",
+    "code": "face",
+    "side": null,
+    "state": null,
+    "effect": "generic"
+   },
+   {
+    "box": "bd_leg_L",
+    "code": "leg",
+    "side": "L",
+    "state": null,
+    "effect": "generic"
+   },
+   {
+    "box": "bd_leg_R",
+    "code": "leg",
+    "side": "R",
+    "state": null,
+    "effect": "generic"
+   },
+   {
+    "box": "bd_object",
+    "code": "object",
+    "side": null,
+    "state": null,
+    "effect": "generic"
+   },
+   {
+    "box": "bd_oppai_L",
+    "code": "oppai",
+    "side": "L",
+    "state": null,
+    "effect": "generic"
+   },
+   {
+    "box": "bd_oppai_R",
+    "code": "oppai",
+    "side": "R",
+    "state": null,
+    "effect": "generic"
+   }
+  ],
   "orphanReactions": []
  },
  "world": {

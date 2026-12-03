@@ -16,7 +16,8 @@ arm_string_3
 bounds:3375,244,774,662
 rotate:270
 arm_string_4
-bounds:232,369,424,574
+bounds:930,273,424,574
+rotate:90
 arm_string_5
 bounds:950,559,290,1076
 rotate:90
@@ -303,13 +304,16 @@ nipple_R_UNCEN_5
 bounds:2520,3973,243,121
 offsets:5,0,248,123
 panty_2_UNCEN
-bounds:2214,183,679,756
+bounds:2,155,679,756
 rotate:270
 panty_2_UNCEN_shadow
 bounds:3033,346,672,743
 offsets:18,22,690,765
 rotate:270
 panty_UNCEN
+bounds:2214,183,679,756
+rotate:270
+panty_UNCEN_jp
 bounds:1689,339,679,756
 rotate:270
 panty_UNCEN_shadow
